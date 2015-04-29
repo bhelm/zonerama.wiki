@@ -13,3 +13,13 @@ make sure you read ALL wiki articles carefully if you have problems.
 - [Configuration](config)
 - [Requirements](requirements)
 - [How it Works](howitworks)
+
+## Screenshots
+
+two cameras merged into one:
+
+![](http://rw23.de/zonerama/419-capture-scaled.jpg)
+
+nine cameras merged into one (two of them did not record at that moment):
+
+![](http://rw23.de/zonerama/zonerama-9-scaled.jpg)
